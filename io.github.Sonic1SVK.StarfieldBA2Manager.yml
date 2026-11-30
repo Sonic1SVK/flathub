@@ -14,6 +14,16 @@ finish-args:
 modules:
   - python-deps.json
 
+  - name: vgmstream-cli
+    buildsystem: simple
+    build-commands:
+      - install -Dm755 vgmstream-cli ${FLATPAK_DEST}/bin/vgmstream-cli
+      - mkdir -p ${FLATPAK_DEST}/lib && cp -a *.so* ${FLATPAK_DEST}/lib/ 2>/dev/null || true
+    sources:
+      - type: archive
+        url: https://github.com/vgmstream/vgmstream/releases/download/r2168/vgmstream-linux.zip
+        sha256: 2dfdfddda68e0e36e62f20dc050a4e45f4bc3318c7efeadf8a063df646d57c84
+
   - name: starfield-ba2-manager
     buildsystem: simple
     build-commands:
