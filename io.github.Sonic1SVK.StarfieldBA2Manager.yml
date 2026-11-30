@@ -1,6 +1,6 @@
 app-id: io.github.Sonic1SVK.StarfieldBA2Manager
 runtime: org.kde.Platform
-runtime-version: '6.8'
+runtime-version: '6.11'
 sdk: org.kde.Sdk
 command: starfield-ba2-manager
 finish-args:
